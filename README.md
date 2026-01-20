@@ -1,16 +1,45 @@
-# React + Vite
+# my-spa
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **React Single Page Application (SPA)** built with React, React Router, and Vite. This project demonstrates a simple multi-page SPA with navigation, components, and styling.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Table of Contents
 
-## React Compiler
+- [Features](#features)  
+- [Demo](#demo)  
+- [Technologies](#technologies)  
+- [Installation](#installation)  
+- [Usage](#usage)  
+- [Folder Structure](#folder-structure)  
+- [Contributing](#contributing)  
+- [License](#license)  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Multi-page SPA using **React Router**  
+- Responsive layout with **CSS styling**  
+- Easily extendable component-based structure  
+- Fast build system with **Vite**  
+
+---
+
+## Technologies
+
+- [React](https://reactjs.org/)  
+- [React Router](https://reactrouter.com/)  
+- [Vite](https://vitejs.dev/)  
+- HTML5 & CSS3  
+- JavaScript (ES6+)  
+
+---
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/ShionShibu/my-spa.git
+cd my-spa
